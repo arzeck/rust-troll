@@ -1,0 +1,17 @@
+# Secrets and local configuration
+.env
+.env.local
+.env.*.local
+
+# Rust
+target/
+agent/target/
+
+# Bun / Node
+node_modules/
+server/node_modules/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
